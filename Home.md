@@ -4,3 +4,5 @@ This is my first python program and was designed to include the fundamentals, as
 
 Features:
 * game difficulty selector
+* 8-stage graphic animation
+* previously guessed display
